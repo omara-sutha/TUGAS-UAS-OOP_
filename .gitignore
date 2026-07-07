@@ -1,0 +1,28 @@
+# NetBeans
+nbproject/
+build/
+dist/
+nbactions.xml
+nb-configuration.xml
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
